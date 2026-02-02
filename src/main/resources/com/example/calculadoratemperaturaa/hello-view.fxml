@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="487.0" prefWidth="779.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ImageView fitHeight="487.0" fitWidth="352.0">
+         <image>
+            <Image url="@../../../../../../../HD-wallpaper-foca-seal-icio.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="467.0" fitWidth="431.0" layoutX="349.0">
+         <image>
+            <Image url="@../../../../../../../istockphoto-501027517-612x612.jpg" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#0a3054" height="487.0" layoutX="349.0" stroke="#0a3054" strokeType="INSIDE" width="439.0" />
+      <Text fill="WHITE" layoutX="423.0" layoutY="54.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Conversor de Temperatura">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Text>
+      <Label layoutX="381.0" layoutY="117.0" text="Digite o valor de uma temperatura" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Spinner layoutX="616.0" layoutY="115.0" prefHeight="25.0" prefWidth="127.0" />
+      <Label layoutX="390.0" layoutY="174.0" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="396.0" layoutY="194.0" text="Temperatura Inicial:" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="399.0" layoutY="248.0" text="Temperatura Final:" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <ChoiceBox layoutX="541.0" layoutY="192.0" prefWidth="150.0" />
+      <ChoiceBox layoutX="541.0" layoutY="246.0" prefWidth="150.0" />
+      <Button layoutX="512.0" layoutY="310.0" mnemonicParsing="false" prefHeight="32.0" prefWidth="100.0" text="Converter" />
+      <Label layoutX="441.0" layoutY="405.0" text="Resultado" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <TextField layoutX="542.0" layoutY="402.0" />
+   </children>
+</Pane>
